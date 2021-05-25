@@ -16,6 +16,7 @@
 
 
 
+
 ### `trails`
 | column name      | data type | details                       |
 |------------------|-----------|-------------------------------|
@@ -36,3 +37,20 @@
 | `created_at`     | datetime  | not null                      |
 | `updated_at`     | datetime  | not null                      |
 
+
+
+
+### `parks`
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `name`        | string    | not null              |
+| `description` | text      | not null              |
+| `short_descr` | text      | not null              |
+| `area`        | integer   | not null              |
+| `longitude`   | float     | not null              |
+| `latitude`    | float     | not null              |
+| `features`    | string    | not null              |
+| `rating`      | float     | not null              |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
