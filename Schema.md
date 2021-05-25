@@ -14,9 +14,6 @@
 | `created_at`     | datetime  | not null                  |
 | `updated_at`     | datetime  | not null                  |
 
-
-
-
 ### `trails`
 | column name      | data type | details                       |
 |------------------|-----------|-------------------------------|
@@ -37,9 +34,6 @@
 | `created_at`     | datetime  | not null                      |
 | `updated_at`     | datetime  | not null                      |
 
-
-
-
 ### `parks`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -54,3 +48,15 @@
 | `rating`      | float     | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
+
+### `reviews`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `title`      | string    | not null                       |
+| `body`       | text      | not null                       |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `trail_id`   | integer   |                                |
+| `park_id`    | integer   |                                |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
