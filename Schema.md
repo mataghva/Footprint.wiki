@@ -15,3 +15,24 @@
 | `updated_at`     | datetime  | not null                  |
 
 
+
+### `trails`
+| column name      | data type | details                       |
+|------------------|-----------|-------------------------------|
+| `id`             | integer   | not null, primary key         |
+| `name`           | string    | not null                      |
+| `description`    | text      | not null                      |
+| `short_descr`    | text      | not null                      |
+| `length`         | integer   | not null                      |
+| `longitude`      | float     | not null                      |
+| `latitude`       | float     | not null                      |
+| `elevation_gain` | integer   | not null                      |
+| `difficulty`     | string    | not null                      |
+| `usage`          | string    | not null                      |
+| `route_type`     | string    | not null                      |
+| `features`       | string    | not null                      |
+| `rating`         | float     | not null                      |
+| `park_id`        | integer   | not null,indexed, foreign key |
+| `created_at`     | datetime  | not null                      |
+| `updated_at`     | datetime  | not null                      |
+
