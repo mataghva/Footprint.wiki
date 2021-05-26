@@ -61,6 +61,7 @@
 | `body`       | text      | not null                       |
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `trail_id`   | integer   | not null, indexed, foreign key |
+| `rating`     | float     | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
