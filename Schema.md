@@ -45,12 +45,7 @@
 |---------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `name`        | string    | not null, indexed, unique | 
-| `description` | text      | not null                  |
-| `short_descr` | text      | not null                  |
-| `area`        | float     | not null                  |
-| `longitude`   | float     | not null                  |
-| `latitude`    | float     | not null                  |
-| `features`    | string    | not null                  |
+| `description` | text      |                           |
 | `rating`      | float     | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
@@ -64,12 +59,13 @@
 | `title`      | string    | not null, indexed, unique      |
 | `body`       | text      | not null                       |
 | `user_id`    | integer   | not null, indexed, foreign key |
-| `trail_id`   | integer   |                                |
-| `park_id`    | integer   |                                |
+| `trail_id`   | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 - `user_id` refrences `author`
+- `trail_id` refrences `trail`
 - index on `title, unique: true`
 - index on `user_id, unique: true`
+- index on `trail_id, unique: true`
 
