@@ -8,23 +8,23 @@
 - Users can't use certain features  without logging in (writing reviews)
 
 **3. Search trails and parks** (3 days)
-    - Users can search trails and parks by name
-    - Users can filter results
+- Users can search trails and parks by name
+- Users can filter results
 
 **4. Show information of each trail** (4 days)
-    - Show name, description and basic information
-    - Show each trail on a map
-    - Map should have capability to zoom in/out
-    - Show images of each trail
+- Show name, description and basic information
+- Show each trail on a map
+- Map should have capability to zoom in/out
+- Show images of each trail
 
 **5. Show information of each park** (2 days)
-    - Show name and description of parks
-    - Show the list of trails inside each park
-    - Provide a map showing the park and all trails inside it
+- Show name and description of parks
+- Show the list of trails inside each park
+- Provide a map showing the park and all trails inside it
 
 **6. Users review** (2 1/2 days)
-    - Users can write reviews on trails and parks
-    - Users can send a rating
+- Users can write reviews on trails and parks
+- Users can send a rating
 
 **7. A production README** (1/2 day)
 
