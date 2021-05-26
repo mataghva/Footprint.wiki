@@ -1,2 +1,2 @@
 ### Welcome to the Footprint wiki!
-[Footprint] live page
+[Footprint live page](https://www.alltrails.com)
