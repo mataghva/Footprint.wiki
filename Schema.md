@@ -23,7 +23,7 @@
 | `name`           | string    | not null, indexed, unique     |
 | `description`    | text      | not null                      |
 | `short_descr`    | text      | not null                      |
-| `length`         | integer   | not null                      |
+| `length`         | float     | not null                      |
 | `longitude`      | float     | not null                      |
 | `latitude`       | float     | not null                      |
 | `elevation_gain` | integer   | not null                      |
@@ -47,7 +47,7 @@
 | `name`        | string    | not null, indexed, unique | 
 | `description` | text      | not null                  |
 | `short_descr` | text      | not null                  |
-| `area`        | integer   | not null                  |
+| `area`        | float     | not null                  |
 | `longitude`   | float     | not null                  |
 | `latitude`    | float     | not null                  |
 | `features`    | string    | not null                  |
