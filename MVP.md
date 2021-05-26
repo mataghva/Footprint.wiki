@@ -1,6 +1,6 @@
 ## MVP List
 
-###1. Hosting on Heroku (06/02/2021)
+1. ###Hosting on Heroku (06/02/2021)
 
 ###2. New account creation, login, and guest/demo login (2 days)
     - Users can sign up, sign in and log out
