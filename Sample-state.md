@@ -1,5 +1,3 @@
-## Sample state
-
 ```
 {
     entities: {
@@ -42,10 +40,10 @@
                 id: 2,
                 name: "San Pablo Ridge Trail",
                 shortDescr: "A pleasant loop trail in Alvarado park and access to Wildcat Canyon Regional Park.",
-                description: "San Pablo Ridge Trail is a 7 mile moderately trafficked loop trail located near Richmond, 
-                            California that features beautiful wild flowers and is rated as difficult. The trail is 
-                            primarily used for hiking, running, nature trips, and mountain biking and is accessible year-round. 
-                            Dogs are also able to use this trail.",
+                description: "San Pablo Ridge Trail is a 7 mile moderately trafficked loop trail located near 
+                            Richmond, California that features beautiful wild flowers and is rated as difficult. 
+                            The trail is primarily used for hiking, running, nature trips, and mountain biking 
+                            and is accessible year-round. Dogs are also able to use this trail.",
                 length: 7,
                 latitude: 37.95199,
                 longitude: 122.31786,
