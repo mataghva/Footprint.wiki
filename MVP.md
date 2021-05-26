@@ -3,9 +3,9 @@
 **1. Hosting on Heroku (06/02/2021)**
 
 **2. New account creation, login, and guest/demo login** (2 days)
-    - Users can sign up, sign in and log out
-    - Users can use a demo login to try the site
-    - Users can't use certain features  without logging in (writing reviews)
+- Users can sign up, sign in and log out
+- Users can use a demo login to try the site
+- Users can't use certain features  without logging in (writing reviews)
 
 **3. Search trails and parks** (3 days)
     - Users can search trails and parks by name
