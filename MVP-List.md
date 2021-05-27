@@ -22,6 +22,7 @@ Footprint is a website that users can search for trails/parks, get information a
 
 ## 5. Reviews (06/11/2021, 2 1/2 days)
 - Users can write reviews on trails and parks
+- Users can delete their reviews
 - Users can send a rating
 
 ## 6. Search (06/13/2021, 3 days)
