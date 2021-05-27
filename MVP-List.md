@@ -29,5 +29,5 @@ Footprint is a website that users can search for trails/parks, get information a
 - Users can search trails and parks by name
 - Users can filter results
 
-### 7. A production README (06/11/2021, 1/2 day)
+### 7. Production README (06/11/2021, 1/2 day)
 
