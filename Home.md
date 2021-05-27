@@ -5,4 +5,4 @@
 - [Schema](https://github.com/mataghva/Footprint/wiki/Schema)
 - [Sample State](https://github.com/mataghva/Footprint/wiki/Sample-State)
 - [Front Routes and Components](https://github.com/mataghva/Footprint/wiki/Frontend-Routes)
-- [Backend Routes](https://github.com/mataghva/Footprint/wiki/Backedn-Routes)
+- [Backend Routes](https://github.com/mataghva/Footprint/wiki/Backend-Routes)
