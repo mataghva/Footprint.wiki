@@ -1,3 +1,5 @@
+Footprint is a website that users can search for trails/parks, get information and write a review for them
+
 ## MVP List
 
 **1. Hosting on Heroku (06/02/2021)**
