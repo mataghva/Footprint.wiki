@@ -5,13 +5,13 @@
   - `LoginForm`
 - `/signup`
   - `SignupForm`
-- `/trail/trailId`
+- `/trail/:trailId`
   - `TrailComponent`
   - `ReviewForm`
     - `ReviewItems`
-- `/park/parkId`
+- `/park/:parkId`
   - `ParkComponent`
   - `TrailItems`
-- `/member/memberId`
+- `/member/:memberId`
   - `ProfileComponent`
   
