@@ -1,5 +1,5 @@
 ### Welcome to the Footprint wiki!
-[Footprint live page](https://footprint.herokuapp.com/)
+[Footprint live page](https://footprint-1.herokuapp.com/)
 
 - [MVP List](https://github.com/mataghva/Footprint/wiki/MVP-List)
 - [Schema](https://github.com/mataghva/Footprint/wiki/Schema)
